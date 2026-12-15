@@ -1,0 +1,37 @@
+name: Sync from cal.bcowell.ca
+# The scraper moved to bcowell/hq (calendars/perpetual), which publishes the feeds at cal.bcowell.ca/pm/.
+# This copies them into ics/ under their old names, so subscriptions to this repo's raw links keep updating.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "13 10 * * *" # daily, after hq's Calendars run (08:43 UTC) has deployed
+
+jobs:
+  sync:
+    timeout-minutes: 10
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy the feeds
+        run: |
+          set -euo pipefail
+          # cal.bcowell.ca/pm/<feed>.ics -> ics/<old file>.ics
+          while read -r feed file; do
+            curl -fsS --retry 3 -A "perpetual-calendar-sync (github.com/bcowell/perpetual-calendar)" \
+              -o "/tmp/$feed.ics" "https://cal.bcowell.ca/pm/$feed.ics"
+            # Never replace a good file with an error page
+            head -c 15 "/tmp/$feed.ics" | grep -q '^BEGIN:VCALENDAR' || { echo "::error::$feed.ics isn't a calendar"; exit 1; }
+            mv "/tmp/$feed.ics" "ics/$file.ics"
+          done <<'FEEDS'
+          spike the-spike-is-a-lie
+          pickle interdimensional-pickle-beings
+          fat-stacks fatstacks
+          mcglovin mcglovin
+          parks parks-and-wreck
+          FEEDS
+      - uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: Sync ics from cal.bcowell.ca
+          file_pattern: "ics/*.ics"

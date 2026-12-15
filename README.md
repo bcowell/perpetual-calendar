@@ -1,28 +1,15 @@
 # perpetual-calendar
 
-Creates a subscribable .ics calendar with events by scraping the perpetual motion's schedule for weekly games.
+Subscribable .ics calendars of our Perpetual Motion teams' games.
 
-# Details
+The scraper has moved into a private monorepo, and the calendars now live at **https://cal.bcowell.ca/pm/**:
 
-Uses [playwright](https://playwright.dev/docs/intro) to open a headless browser.
-Lookup team internal id to query the API and parse HTML response to then dump the games as events in an .ics.
-Runs manually through github-actions.
+| Team | Subscribe |
+| --- | --- |
+| The Spike is a Lie (volleyball) | https://cal.bcowell.ca/pm/spike.ics |
+| Interdimensional Pickle Beings (pickleball) | https://cal.bcowell.ca/pm/pickle.ics |
+| Fat Stacks (ultimate) | https://cal.bcowell.ca/pm/fat-stacks.ics |
+| McGlovin (3-pitch) | https://cal.bcowell.ca/pm/mcglovin.ics |
+| Parks and Wreck (3-pitch) | https://cal.bcowell.ca/pm/parks.ics |
 
-Subscribe to a specific calendar by going to https://github.com/bcowell/perpetual-calendar/raw/main/ics/CALENDAR.ics
-
-Substituting in your calendar filename.
-
-# Setup
-
-`npm i` or `yarn`
-
-Run the scraper and create an .ics
-
-```
-npx playwright test get-schedule
-```
-
-# IDEAS
-
-- whatsapp bot to post N days before game. Ask for attendance
-- post previous W/L
+Already subscribed to a link here (`https://github.com/bcowell/perpetual-calendar/raw/main/ics/<file>.ics`)? It keeps working: the `sync` workflow copies the feeds above into `ics/` every day.
