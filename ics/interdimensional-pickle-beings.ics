@@ -171,4 +171,34 @@ DESCRIPTION:Interdimensional Pickle Beings - Lakeside Church - Recreationa
  00 · Cooking Up Dinks 4.91\n  https://www.google.com/maps/d/edit?mid=1R2H
  n8Yj6iwYt_OygJcuRAoIRuKJ5jxY&usp=sharing
 END:VEVENT
+BEGIN:VEVENT
+UID:fc12dde5-d10c-489d-86fe-b7a47e078e01
+SEQUENCE:0
+DTSTAMP:20261215T190711Z
+DTSTART:20261216T020000Z
+DTEND:20261216T023000Z
+SUMMARY:Timmerstees vs Interdimensional Pickle Beings (Playoffs)
+LOCATION:Lakeside # 2
+DESCRIPTION:Interdimensional Pickle Beings - Lakeside Church - Recreational
+  - Open 2's - Tuesday\n  Playoffs: 6th (Timmerstees) vs 7th (Interdimensio
+ nal Pickle Beings)\n  Home: Timmerstees\n  Away: Interdimensional Pickle B
+ eings\n  Spirit (as of Dec 15): Interdimensional Pickle Beings 5.00 · Tim
+ merstees 4.95\n  https://www.google.com/maps/d/edit?mid=1R2Hn8Yj6iwYt_OygJ
+ cuRAoIRuKJ5jxY&usp=sharing
+END:VEVENT
+BEGIN:VEVENT
+UID:2f87ca2b-6453-4eb6-b453-9acd21d75377
+SEQUENCE:0
+DTSTAMP:20261215T190711Z
+DTSTART:20261216T023000Z
+DTEND:20261216T030000Z
+SUMMARY:Interdimensional Pickle Beings playoff game 2 (Pickled Beets or In 
+ A Pickle)
+LOCATION:Lakeside # 1 if we win at 9:00\, Lakeside # 2 if we lose
+DESCRIPTION:Interdimensional Pickle Beings - Lakeside Church - Recreational
+  - Open 2's - Tuesday\n  Playoffs\, second game: the winners of 6th vs 7th
+  and 5th vs 8th play on Lakeside # 1\, and the losers play on Lakeside # 2
+ .\n  Opponent: Pickled Beets (5th) or In A Pickle (8th)\n  https://www.goo
+ gle.com/maps/d/edit?mid=1R2Hn8Yj6iwYt_OygJcuRAoIRuKJ5jxY&usp=sharing
+END:VEVENT
 END:VCALENDAR
